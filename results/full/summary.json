@@ -1,0 +1,137 @@
+{
+  "start": "2017-12-31",
+  "end": "2022-05-31",
+  "config": {
+    "cost_bps": 20,
+    "max_weight": 0.4,
+    "target_vol": 0.15,
+    "trend_months": 10,
+    "momentum_months": 6,
+    "vol_months": 12,
+    "max_age_days": 460,
+    "drawdown_trigger": 0.15,
+    "risk_multiplier": 0.5,
+    "initial": 10000,
+    "mode": "combined"
+  },
+  "metrics": {
+    "combined": {
+      "total_return": 0.9848871597862454,
+      "cagr": 0.16791674262295975,
+      "volatility": 0.1453085476582327,
+      "sharpe_zero_rf": 1.145462623261547,
+      "max_drawdown": 0.15058162554528998,
+      "ending_nav": 19848.871597862453,
+      "months": 53,
+      "fees_usd": 203.83714785512663,
+      "turnover_sum": 7.010680736159513,
+      "trades": 100,
+      "average_exposure": 0.5760235175360556
+    },
+    "benchmark": {
+      "total_return": 0.6650927715187211,
+      "cagr": 0.12237246651876155,
+      "volatility": 0.17423050735540757,
+      "sharpe_zero_rf": 0.7518812615234369,
+      "max_drawdown": 0.19595769561999987,
+      "ending_nav": 16650.927715187212,
+      "months": 53
+    },
+    "technical": {
+      "total_return": 0.905514730915564,
+      "cagr": 0.15717492344402473,
+      "volatility": 0.14130324609727532,
+      "sharpe_zero_rf": 1.1079059281674644,
+      "max_drawdown": 0.14940395325843725,
+      "ending_nav": 19055.14730915564,
+      "months": 53,
+      "fees_usd": 192.65510569040927,
+      "turnover_sum": 6.827498126268819,
+      "trades": 101,
+      "average_exposure": 0.5685516445603377
+    },
+    "fundamental": {
+      "total_return": 1.1673575499645499,
+      "cagr": 0.1914059100370602,
+      "volatility": 0.15296842440172098,
+      "sharpe_zero_rf": 1.2275624718716869,
+      "max_drawdown": 0.1500802486128363,
+      "ending_nav": 21673.5754996455,
+      "months": 53,
+      "fees_usd": 122.41452935058548,
+      "turnover_sum": 4.070232351103713,
+      "trades": 107,
+      "average_exposure": 0.6253583280130111
+    },
+    "equal": {
+      "total_return": 2.5912689368535196,
+      "cagr": 0.33572333224069517,
+      "volatility": 0.23570412690622589,
+      "sharpe_zero_rf": 1.3571569631221927,
+      "max_drawdown": 0.20339589506113775,
+      "ending_nav": 35912.6893685352,
+      "months": 53,
+      "fees_usd": 149.0651870306952,
+      "turnover_sum": 3.335683115614823,
+      "trades": 108,
+      "average_exposure": 1.0
+    }
+  },
+  "cost_sensitivity": {
+    "0": {
+      "total_return": 1.0129231207592908,
+      "cagr": 0.1716315595299054,
+      "volatility": 0.1452215712444993,
+      "sharpe_zero_rf": 1.1682057779256712,
+      "max_drawdown": 0.14970830122614665,
+      "ending_nav": 20129.231207592908,
+      "months": 53,
+      "fees_usd": 0.0
+    },
+    "10": {
+      "total_return": 0.9988566395165297,
+      "cagr": 0.16977276293097088,
+      "volatility": 0.14526375054058133,
+      "sharpe_zero_rf": 1.1568397199123153,
+      "max_drawdown": 0.15014516502081365,
+      "ending_nav": 19988.566395165297,
+      "months": 53,
+      "fees_usd": 102.32453018651545
+    },
+    "20": {
+      "total_return": 0.9848871597862454,
+      "cagr": 0.16791674262295975,
+      "volatility": 0.1453085476582327,
+      "sharpe_zero_rf": 1.145462623261547,
+      "max_drawdown": 0.15058162554528998,
+      "ending_nav": 19848.871597862453,
+      "months": 53,
+      "fees_usd": 203.83714785512663
+    },
+    "50": {
+      "total_return": 0.9435540524209005,
+      "cagr": 0.1623652870942629,
+      "volatility": 0.1454585834778062,
+      "sharpe_zero_rf": 1.1112717390670799,
+      "max_drawdown": 0.15188859355085937,
+      "ending_nav": 19435.540524209006,
+      "months": 53,
+      "fees_usd": 503.56354530773604
+    },
+    "100": {
+      "total_return": 0.889371362319652,
+      "cagr": 0.1549479543439516,
+      "volatility": 0.1452546439285565,
+      "sharpe_zero_rf": 1.0680533125750653,
+      "max_drawdown": 0.15405886445557637,
+      "ending_nav": 18893.71362319652,
+      "months": 53,
+      "fees_usd": 1035.5860842516572
+    }
+  },
+  "data_hashes": {
+    "prices.csv": "36850c7449c8cdfaf6f459c9ca9f4d54d55ebfb11507724d4c5a8ff6d6cdf7bc",
+    "fundamentals.csv": "219d52c1117fc2d1de5adb35314a8db3de6a676dfb27181656dc650524e55461",
+    "benchmark.csv": "deca58d5ce2f108ec56a7754cd9afe64fcffd21730a7c1964c1c6c79eef4efb9"
+  }
+}

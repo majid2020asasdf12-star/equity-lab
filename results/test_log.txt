@@ -1,0 +1,23 @@
+test_benchmark_missing_rejected (test_engine.EngineTests.test_benchmark_missing_rejected) ... ok
+test_duplicate_filing_rejected (test_engine.EngineTests.test_duplicate_filing_rejected) ... ok
+test_execution_close_unknown_to_weights (test_engine.EngineTests.test_execution_close_unknown_to_weights) ... ok
+test_filing_date_strict (test_engine.EngineTests.test_filing_date_strict) ... ok
+test_flat_portfolio_and_benchmark_fees (test_engine.EngineTests.test_flat_portfolio_and_benchmark_fees) ... ok
+test_future_filing_perturbation (test_engine.EngineTests.test_future_filing_perturbation) ... ok
+test_future_price_perturbation (test_engine.EngineTests.test_future_price_perturbation) ... ok
+test_metrics_known_return (test_engine.EngineTests.test_metrics_known_return) ... ok
+test_missing_month_rejected (test_engine.EngineTests.test_missing_month_rejected) ... ok
+test_missing_prices_rejected (test_engine.EngineTests.test_missing_prices_rejected) ... ok
+test_prefix_invariance (test_engine.EngineTests.test_prefix_invariance) ... ok
+test_rebalance_fee_conservation (test_engine.EngineTests.test_rebalance_fee_conservation) ... ok
+test_risk_constraints (test_engine.EngineTests.test_risk_constraints) ... ok
+test_sec_parser_accession_and_future_revision (test_engine.EngineTests.test_sec_parser_accession_and_future_revision) ... ok
+test_signal_lag_and_facts (test_engine.EngineTests.test_signal_lag_and_facts) ... ok
+test_snapshot_validation (test_engine.EngineTests.test_snapshot_validation) ... ok
+test_stale_rejected (test_engine.EngineTests.test_stale_rejected) ... ok
+test_total_fee_matches_order_ledger (test_engine.EngineTests.test_total_fee_matches_order_ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 7.483s
+
+OK

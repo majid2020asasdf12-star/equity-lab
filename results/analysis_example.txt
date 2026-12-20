@@ -1,0 +1,5 @@
+Signal month: 2022-05-31  / execute no earlier than next month-end
+       available_date    margin       roa  liabilities_assets   quality  momentum     trend       vol  technical  target_weight_before_drawdown_overlay
+ticker                                                                                                                                                 
+AAPL       2021-11-30  0.258818  0.269742            0.820257  0.786495 -0.097114 -0.072333  0.247089        0.0                                    0.0
+MSFT       2021-08-31  0.364517  0.183568            0.574605  0.950263 -0.174414 -0.106406  0.270163        0.0                                    0.0

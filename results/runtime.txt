@@ -1,0 +1,5 @@
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+pandas 2.2.3
+numpy 2.3.5
+matplotlib 3.10.8
+requests 2.32.5

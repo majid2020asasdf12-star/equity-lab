@@ -1,0 +1,137 @@
+{
+  "start": "2019-12-31",
+  "end": "2022-05-31",
+  "config": {
+    "cost_bps": 20,
+    "max_weight": 0.4,
+    "target_vol": 0.15,
+    "trend_months": 10,
+    "momentum_months": 6,
+    "vol_months": 12,
+    "max_age_days": 460,
+    "drawdown_trigger": 0.15,
+    "risk_multiplier": 0.5,
+    "initial": 10000,
+    "mode": "combined"
+  },
+  "metrics": {
+    "combined": {
+      "total_return": 0.4934509570793053,
+      "cagr": 0.18053541544734397,
+      "volatility": 0.15761264751616866,
+      "sharpe_zero_rf": 1.1352061418593844,
+      "max_drawdown": 0.09737306188797246,
+      "ending_nav": 14934.509570793052,
+      "months": 29,
+      "fees_usd": 103.988188963164,
+      "turnover_sum": 3.914925998375863,
+      "trades": 60,
+      "average_exposure": 0.6046953746348707
+    },
+    "benchmark": {
+      "total_return": 0.32437862088464997,
+      "cagr": 0.1232793911409702,
+      "volatility": 0.1972475205521996,
+      "sharpe_zero_rf": 0.6878831775835764,
+      "max_drawdown": 0.19756257047904213,
+      "ending_nav": 13243.786208846499,
+      "months": 29
+    },
+    "technical": {
+      "total_return": 0.4736765497787623,
+      "cagr": 0.17404206520593402,
+      "volatility": 0.15690047606328703,
+      "sharpe_zero_rf": 1.1040544763310243,
+      "max_drawdown": 0.09722850367103353,
+      "ending_nav": 14736.765497787623,
+      "months": 29,
+      "fees_usd": 102.66386320765625,
+      "turnover_sum": 3.919187667508151,
+      "trades": 60,
+      "average_exposure": 0.5971625000990751
+    },
+    "fundamental": {
+      "total_return": 0.4841909457265734,
+      "cagr": 0.17750100748550035,
+      "volatility": 0.1621330110450801,
+      "sharpe_zero_rf": 1.0918785226100425,
+      "max_drawdown": 0.11975338750345577,
+      "ending_nav": 14841.909457265734,
+      "months": 29,
+      "fees_usd": 61.40897067811821,
+      "turnover_sum": 2.4292049496266106,
+      "trades": 60,
+      "average_exposure": 0.6168415221748261
+    },
+    "equal": {
+      "total_return": 0.9169619755518965,
+      "cagr": 0.3090116646314085,
+      "volatility": 0.25611916691697734,
+      "sharpe_zero_rf": 1.1843792156740443,
+      "max_drawdown": 0.1765801543840455,
+      "ending_nav": 19169.619755518965,
+      "months": 29,
+      "fees_usd": 79.18717392437749,
+      "turnover_sum": 2.6297213705766893,
+      "trades": 60,
+      "average_exposure": 1.0
+    }
+  },
+  "cost_sensitivity": {
+    "0": {
+      "total_return": 0.5051946631014954,
+      "cagr": 0.18436788314100272,
+      "volatility": 0.15754220120979753,
+      "sharpe_zero_rf": 1.1565021039459353,
+      "max_drawdown": 0.09574473240922321,
+      "ending_nav": 15051.946631014955,
+      "months": 29,
+      "fees_usd": 0.0
+    },
+    "10": {
+      "total_return": 0.49931143594478566,
+      "cagr": 0.18245013706566415,
+      "volatility": 0.15757590865163998,
+      "sharpe_zero_rf": 1.1458608243571817,
+      "max_drawdown": 0.09604676523223465,
+      "ending_nav": 14993.114359447856,
+      "months": 29,
+      "fees_usd": 52.10278205441989
+    },
+    "20": {
+      "total_return": 0.4934509570793053,
+      "cagr": 0.18053541544734397,
+      "volatility": 0.15761264751616866,
+      "sharpe_zero_rf": 1.1352061418593844,
+      "max_drawdown": 0.09737306188797246,
+      "ending_nav": 14934.509570793052,
+      "months": 29,
+      "fees_usd": 103.988188963164
+    },
+    "50": {
+      "total_return": 0.47600508487367765,
+      "cagr": 0.17480933218551797,
+      "volatility": 0.15774095022171358,
+      "sharpe_zero_rf": 1.1031684944431457,
+      "max_drawdown": 0.1013424515768322,
+      "ending_nav": 14760.050848736777,
+      "months": 29,
+      "fees_usd": 258.3491882209014
+    },
+    "100": {
+      "total_return": 0.4473750225053543,
+      "cagr": 0.16532574395844835,
+      "volatility": 0.15801444164588685,
+      "sharpe_zero_rf": 1.0495677887814445,
+      "max_drawdown": 0.10792655928683148,
+      "ending_nav": 14473.750225053544,
+      "months": 29,
+      "fees_usd": 511.35367866280836
+    }
+  },
+  "data_hashes": {
+    "prices.csv": "36850c7449c8cdfaf6f459c9ca9f4d54d55ebfb11507724d4c5a8ff6d6cdf7bc",
+    "fundamentals.csv": "219d52c1117fc2d1de5adb35314a8db3de6a676dfb27181656dc650524e55461",
+    "benchmark.csv": "deca58d5ce2f108ec56a7754cd9afe64fcffd21730a7c1964c1c6c79eef4efb9"
+  }
+}

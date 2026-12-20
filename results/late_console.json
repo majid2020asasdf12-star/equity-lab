@@ -1,0 +1,63 @@
+{
+  "combined": {
+    "total_return": 0.4934509570793053,
+    "cagr": 0.18053541544734397,
+    "volatility": 0.15761264751616866,
+    "sharpe_zero_rf": 1.1352061418593844,
+    "max_drawdown": 0.09737306188797246,
+    "ending_nav": 14934.509570793052,
+    "months": 29,
+    "fees_usd": 103.988188963164,
+    "turnover_sum": 3.914925998375863,
+    "trades": 60,
+    "average_exposure": 0.6046953746348707
+  },
+  "benchmark": {
+    "total_return": 0.32437862088464997,
+    "cagr": 0.1232793911409702,
+    "volatility": 0.1972475205521996,
+    "sharpe_zero_rf": 0.6878831775835764,
+    "max_drawdown": 0.19756257047904213,
+    "ending_nav": 13243.786208846499,
+    "months": 29
+  },
+  "technical": {
+    "total_return": 0.4736765497787623,
+    "cagr": 0.17404206520593402,
+    "volatility": 0.15690047606328703,
+    "sharpe_zero_rf": 1.1040544763310243,
+    "max_drawdown": 0.09722850367103353,
+    "ending_nav": 14736.765497787623,
+    "months": 29,
+    "fees_usd": 102.66386320765625,
+    "turnover_sum": 3.919187667508151,
+    "trades": 60,
+    "average_exposure": 0.5971625000990751
+  },
+  "fundamental": {
+    "total_return": 0.4841909457265734,
+    "cagr": 0.17750100748550035,
+    "volatility": 0.1621330110450801,
+    "sharpe_zero_rf": 1.0918785226100425,
+    "max_drawdown": 0.11975338750345577,
+    "ending_nav": 14841.909457265734,
+    "months": 29,
+    "fees_usd": 61.40897067811821,
+    "turnover_sum": 2.4292049496266106,
+    "trades": 60,
+    "average_exposure": 0.6168415221748261
+  },
+  "equal": {
+    "total_return": 0.9169619755518965,
+    "cagr": 0.3090116646314085,
+    "volatility": 0.25611916691697734,
+    "sharpe_zero_rf": 1.1843792156740443,
+    "max_drawdown": 0.1765801543840455,
+    "ending_nav": 19169.619755518965,
+    "months": 29,
+    "fees_usd": 79.18717392437749,
+    "turnover_sum": 2.6297213705766893,
+    "trades": 60,
+    "average_exposure": 1.0
+  }
+}
